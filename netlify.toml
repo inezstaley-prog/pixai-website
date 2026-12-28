@@ -1,0 +1,47 @@
+# Duplicate / non-public paths: keep out of search results.
+[[headers]]
+  for = "/deploy%205/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/uploads/index.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# One URL per page: send .html versions to the clean URL.
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/portfolio.html"
+  to = "/portfolio"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/websites-seo.html"
+  to = "/websites-seo"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacy.html"
+  to = "/privacy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms.html"
+  to = "/terms"
+  status = 301
+  force = true
+
+# Self-hosted runtime libraries (versioned files, safe to cache long-term)
+[[headers]]
+  for = "/vendor/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
