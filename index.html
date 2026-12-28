@@ -165,7 +165,7 @@
 
     <!-- Right: motion visual -->
     <div ref="{{ heroVisualRef }}" data-m="hero-visual" style="position: relative; margin: 0; background: #000000; will-change: transform">
-      <video data-hero-video="" src="uploads/Glass_Girl_TRANS_HIGH.web.mp4" poster="uploads/glass-girl-poster.webp" aria-label="AI-generated glass-effect fashion portrait video created by PixAI AI Solutions (muted, decorative)" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: 50% 50%; display: block; -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.35) 12%, #000 30%); mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.35) 12%, #000 30%)"></video>
+      <video data-hero-video="" data-src-desktop="uploads/Glass_Girl_hero_desktop.mp4" data-src-mobile="uploads/Glass_Girl_hero_mobile.mp4" poster="uploads/glass-girl-poster.webp" aria-label="AI-generated glass-effect fashion portrait video created by PixAI AI Solutions (muted, decorative)" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: 50% 50%; display: block; -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.35) 12%, #000 30%); mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.35) 12%, #000 30%)"></video>
     </div>
   </section>
 
@@ -189,7 +189,7 @@
 
       <a href="/portfolio#video" style="display: block; color: #F5F2EB">
         <div style="position: relative; aspect-ratio: 4 / 5; overflow: hidden; border: 1px solid rgba(201,162,75,0.22); background: #0A0A0A">
-          <video src="uploads/neurogum-loop.mp4" poster="uploads/neurogum-poster.webp" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="metadata" aria-label="Neurogum product ad (muted preview)" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block"></video>
+          <video data-lazy-video="" data-src-desktop="uploads/neurogum-loop-desktop.mp4" data-src-mobile="uploads/neurogum-loop-mobile.mp4" poster="uploads/neurogum-poster.webp" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="none" aria-label="Neurogum product ad (muted preview)" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block"></video>
         </div>
         <div style="display:flex;flex-direction:column;gap:6px;padding-top:16px"><span style="font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(245,242,235,0.55)">Video Ad</span><span style="font-family: 'Playfair Display', serif; font-size: clamp(17px,1.5vw,23px); line-height: 1.2; color: #F5F2EB">Neurogum</span></div>
       </a>
@@ -227,7 +227,7 @@
   <section id="create" data-screen-label="03 What We Create" style="position: relative; overflow: hidden; border-top: 1px solid rgba(201,162,75,0.14); padding: 140px clamp(24px, 5vw, 72px) 150px">
 
     <div data-wave-layer="services" aria-hidden="true" style="position: absolute; top: 3%; right: 0; width: min(70vw, 1020px); height: 54%; z-index: -1; pointer-events: none; overflow: hidden">
-      <video data-wave-src="uploads/wave-no-sound-web.mp4" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="none" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% 50%; display: block; opacity: 0; transition: opacity 1.4s ease; transform: rotate(-7deg) scale(1.08); mix-blend-mode: screen; -webkit-mask-image: radial-gradient(ellipse closest-side at 46% 50%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%); mask-image: radial-gradient(ellipse closest-side at 46% 50%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%)"></video>
+      <video data-wave-src="uploads/wave-desktop.mp4" data-wave-src-mobile="uploads/wave-mobile.mp4" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="none" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% 50%; display: block; opacity: 0; transition: opacity 1.4s ease; transform: rotate(-7deg) scale(1.08); mix-blend-mode: screen; -webkit-mask-image: radial-gradient(ellipse closest-side at 46% 50%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%); mask-image: radial-gradient(ellipse closest-side at 46% 50%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%)"></video>
     </div>
 
     <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 70px">
@@ -300,7 +300,7 @@
   <section id="packages" data-screen-label="04 Packages" style="position: relative; overflow: hidden; border-top: 1px solid rgba(201,162,75,0.14); padding: 140px clamp(24px, 5vw, 72px) 150px">
 
     <div data-wave-layer="packages" aria-hidden="true" style="position: absolute; bottom: 2%; left: 0; width: min(86vw, 1260px); height: 48%; z-index: -1; pointer-events: none; overflow: hidden">
-      <video data-wave-src="uploads/wave-no-sound-web.mp4" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="none" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 30%; display: block; opacity: 0; transition: opacity 1.4s ease; transform: rotate(4deg) scale(1.15); mix-blend-mode: screen; -webkit-mask-image: radial-gradient(ellipse closest-side at 54% 46%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%); mask-image: radial-gradient(ellipse closest-side at 54% 46%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%)"></video>
+      <video data-wave-src="uploads/wave-desktop.mp4" data-wave-src-mobile="uploads/wave-mobile.mp4" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="none" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 30%; display: block; opacity: 0; transition: opacity 1.4s ease; transform: rotate(4deg) scale(1.15); mix-blend-mode: screen; -webkit-mask-image: radial-gradient(ellipse closest-side at 54% 46%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%); mask-image: radial-gradient(ellipse closest-side at 54% 46%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%)"></video>
     </div>
 
     <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 30px">
@@ -504,7 +504,7 @@
   <section id="contact" data-screen-label="07 Contact" style="position: relative; overflow: hidden; border-top: 1px solid rgba(201,162,75,0.14); padding: 140px clamp(24px, 5vw, 72px) 170px">
 
     <div data-wave-layer="contact" aria-hidden="true" style="position: absolute; bottom: 2%; left: 50%; transform: translateX(-50%); width: min(94vw, 1520px); height: 58%; z-index: -1; pointer-events: none; overflow: hidden">
-      <video data-wave-src="uploads/wave-no-sound-web.mp4" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="none" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; opacity: 0; transition: opacity 1.4s ease; transform: scale(1.05); mix-blend-mode: screen; -webkit-mask-image: radial-gradient(ellipse closest-side at 50% 54%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%); mask-image: radial-gradient(ellipse closest-side at 50% 54%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%)"></video>
+      <video data-wave-src="uploads/wave-desktop.mp4" data-wave-src-mobile="uploads/wave-mobile.mp4" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="none" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; opacity: 0; transition: opacity 1.4s ease; transform: scale(1.05); mix-blend-mode: screen; -webkit-mask-image: radial-gradient(ellipse closest-side at 50% 54%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%); mask-image: radial-gradient(ellipse closest-side at 50% 54%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.3) 62%, rgba(0,0,0,0.09) 82%, transparent 100%)"></video>
     </div>
 
     <div data-m="contact" style="display: grid; grid-template-columns: minmax(400px, 44%) 1fr; gap: clamp(56px, 7vw, 130px); align-items: start">
@@ -631,9 +631,16 @@ class Component extends DCLogic {
   componentDidMount() {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+    // Lighter video files for phones, small windows and Data Saver; full-quality files elsewhere.
+    const small = window.matchMedia("(max-width: 820px)").matches ||
+      !!(navigator.connection && (navigator.connection.saveData || /(^|-)2g$/.test(navigator.connection.effectiveType || "")));
+    this._small = small;
+    const pick = (el) => el.getAttribute(small ? "data-src-mobile" : "data-src-desktop") || el.getAttribute("data-src-desktop");
+
     // Autoplay only sticks if muted+playsinline are set as PROPERTIES before play().
     const hero = document.querySelector("[data-hero-video]");
     if (hero) {
+      hero.src = pick(hero);
       hero.muted = true; hero.defaultMuted = true; hero.volume = 0;
       hero.playsInline = true; hero.loop = true; hero.autoplay = true;
       hero.setAttribute("muted", ""); hero.setAttribute("playsinline", "");
@@ -657,6 +664,22 @@ class Component extends DCLogic {
     };
     document.addEventListener("click", this._pkgClick);
 
+    // Below-the-fold looping videos (Neurogum): download only when the visitor nears the section.
+    const lazyVids = Array.prototype.slice.call(document.querySelectorAll("[data-lazy-video]"));
+    if (lazyVids.length) {
+      const lio = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          const v = en.target;
+          if (en.isIntersecting) {
+            if (!v.getAttribute("src")) { v.muted = true; v.defaultMuted = true; v.playsInline = true; v.src = pick(v); v.load(); }
+            const p = v.play(); if (p && p.catch) p.catch(() => {});
+          } else if (v.getAttribute("src")) { v.pause(); }
+        });
+      }, { rootMargin: "400px 0px" });
+      lazyVids.forEach((v) => lio.observe(v));
+      this._lazyIO = lio;
+    }
+
     const waves = Array.prototype.slice.call(document.querySelectorAll("[data-wave-src]"));
     if (waves.length) {
       const peak = { services: 0.34, packages: 0.26, contact: 0.3 };
@@ -665,7 +688,7 @@ class Component extends DCLogic {
           const v = en.target;
           const key = v.parentNode.getAttribute("data-wave-layer");
           if (en.isIntersecting) {
-            if (!v.src) { v.src = v.getAttribute("data-wave-src"); v.load(); }
+            if (!v.src) { v.src = (small && v.getAttribute("data-wave-src-mobile")) || v.getAttribute("data-wave-src"); v.load(); }
             v.style.opacity = String(peak[key] || 0.28);
             if (!reduce) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
           } else if (!reduce) { v.pause(); }
@@ -707,6 +730,7 @@ class Component extends DCLogic {
     if (this._pkgClick) document.removeEventListener("click", this._pkgClick);
     if (this._onScroll) window.removeEventListener("scroll", this._onScroll);
     if (this._waveScroll) window.removeEventListener("scroll", this._waveScroll);
+    if (this._lazyIO) this._lazyIO.disconnect();
     if (this._waveIO) this._waveIO.disconnect();
   }
 
