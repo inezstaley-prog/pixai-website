@@ -46,6 +46,8 @@
   .play { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; cursor: pointer; transition: opacity .4s; }
   :host([data-filled]) .play, :host([poster]) .play { display: flex; }
   :host([data-playing]) .play { opacity: 0; }
+  :host([data-playing]) .play:focus-visible { opacity: 1; }
+  .play:focus-visible { outline: 2px solid #C9A24B; outline-offset: -4px; }
   .disc { width: 54px; height: 54px; border-radius: 50%; border: 1px solid rgba(201,162,75,0.75); background: rgba(0,0,0,0.32);
           backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center; transition: transform .35s, background .35s; }
   .play:hover .disc { transform: scale(1.12); background: rgba(201,162,75,0.24); }
@@ -60,12 +62,25 @@
 </style>
 <video loop playsinline preload="none"></video>
 <div class="ph"><div class="arrow">&#8593;</div><div>${ph}</div></div>
-<div class="play"><div class="disc"><div class="tri"></div></div></div>
+<div class="play" role="button" tabindex="0"><div class="disc"><div class="tri"></div></div></div>
 <div class="tools"><button data-act="replace">Replace</button><button data-act="clear">Remove</button></div>
 <input type="file" accept="video/mp4,video/*" hidden>`;
 
       const v = root.querySelector('video');
       const input = root.querySelector('input');
+      // Accessibility: describe the video, and make the play control reachable by keyboard.
+      const desc = this.getAttribute('label') || this.getAttribute('aria-label') || '';
+      const playBtn = root.querySelector('.play');
+      const setLabel = () => {
+        const paused = v.paused;
+        playBtn.setAttribute('aria-label', (paused ? 'Play video' : 'Pause video') + (desc ? ': ' + desc : ''));
+      };
+      if (desc) v.setAttribute('aria-label', desc);
+      setLabel();
+      v.addEventListener('play', setLabel); v.addEventListener('pause', setLabel);
+      playBtn.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); playBtn.click(); }
+      });
       v.muted = false; v.volume = 1;
       v.preload = 'none';
       if (poster) v.poster = poster;

@@ -1,7 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /deploy%205/
-Disallow: /uploads/index.html
 
 # AI search and answer-engine crawlers are welcome
 User-agent: GPTBot
